@@ -1,0 +1,15 @@
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Swift Package Manager build folders (Package.resolved IS committed)
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# API keys
+Secrets.xcconfig

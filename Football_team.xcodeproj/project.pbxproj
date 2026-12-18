@@ -1,0 +1,600 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F0A1B2C3D4E5F60718293A01 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = F0A1B2C3D4E5F60718293A02 /* Kingfisher */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D85DA6F130D29C2300045D7B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D85DA6D230D29C2200045D7B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D85DA6D930D29C2200045D7B;
+			remoteInfo = Football_team;
+		};
+		D85DA6FB30D29C2300045D7B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D85DA6D230D29C2200045D7B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D85DA6D930D29C2200045D7B;
+			remoteInfo = Football_team;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D85DA6DA30D29C2200045D7B /* Football_team.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Football_team.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D85DA6F030D29C2300045D7B /* Football_teamTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Football_teamTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D85DA6FA30D29C2300045D7B /* Football_teamUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Football_teamUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F0A1B2C3D4E5F60718293A04 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D85DA70230D29C2300045D7B /* Exceptions for "Football_team" folder in "Football_team" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D85DA6D930D29C2200045D7B /* Football_team */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D85DA6DC30D29C2200045D7B /* Football_team */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D85DA70230D29C2300045D7B /* Exceptions for "Football_team" folder in "Football_team" target */,
+			);
+			path = Football_team;
+			sourceTree = "<group>";
+		};
+		D85DA6F330D29C2300045D7B /* Football_teamTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Football_teamTests;
+			sourceTree = "<group>";
+		};
+		D85DA6FD30D29C2300045D7B /* Football_teamUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Football_teamUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D85DA6D730D29C2200045D7B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0A1B2C3D4E5F60718293A01 /* Kingfisher in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D85DA6ED30D29C2300045D7B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D85DA6F730D29C2300045D7B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D85DA6D130D29C2200045D7B = {
+			isa = PBXGroup;
+			children = (
+				F0A1B2C3D4E5F60718293A04 /* Config.xcconfig */,
+				D85DA6DC30D29C2200045D7B /* Football_team */,
+				D85DA6F330D29C2300045D7B /* Football_teamTests */,
+				D85DA6FD30D29C2300045D7B /* Football_teamUITests */,
+				D85DA6DB30D29C2200045D7B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D85DA6DB30D29C2200045D7B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D85DA6DA30D29C2200045D7B /* Football_team.app */,
+				D85DA6F030D29C2300045D7B /* Football_teamTests.xctest */,
+				D85DA6FA30D29C2300045D7B /* Football_teamUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D85DA6D930D29C2200045D7B /* Football_team */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D85DA70330D29C2300045D7B /* Build configuration list for PBXNativeTarget "Football_team" */;
+			buildPhases = (
+				D85DA6D630D29C2200045D7B /* Sources */,
+				D85DA6D730D29C2200045D7B /* Frameworks */,
+				D85DA6D830D29C2200045D7B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D85DA6DC30D29C2200045D7B /* Football_team */,
+			);
+			name = Football_team;
+			packageProductDependencies = (
+				F0A1B2C3D4E5F60718293A02 /* Kingfisher */,
+			);
+			productName = Football_team;
+			productReference = D85DA6DA30D29C2200045D7B /* Football_team.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D85DA6EF30D29C2300045D7B /* Football_teamTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D85DA70830D29C2300045D7B /* Build configuration list for PBXNativeTarget "Football_teamTests" */;
+			buildPhases = (
+				D85DA6EC30D29C2300045D7B /* Sources */,
+				D85DA6ED30D29C2300045D7B /* Frameworks */,
+				D85DA6EE30D29C2300045D7B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D85DA6F230D29C2300045D7B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D85DA6F330D29C2300045D7B /* Football_teamTests */,
+			);
+			name = Football_teamTests;
+			packageProductDependencies = (
+			);
+			productName = Football_teamTests;
+			productReference = D85DA6F030D29C2300045D7B /* Football_teamTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D85DA6F930D29C2300045D7B /* Football_teamUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D85DA70B30D29C2300045D7B /* Build configuration list for PBXNativeTarget "Football_teamUITests" */;
+			buildPhases = (
+				D85DA6F630D29C2300045D7B /* Sources */,
+				D85DA6F730D29C2300045D7B /* Frameworks */,
+				D85DA6F830D29C2300045D7B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D85DA6FC30D29C2300045D7B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D85DA6FD30D29C2300045D7B /* Football_teamUITests */,
+			);
+			name = Football_teamUITests;
+			packageProductDependencies = (
+			);
+			productName = Football_teamUITests;
+			productReference = D85DA6FA30D29C2300045D7B /* Football_teamUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D85DA6D230D29C2200045D7B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					D85DA6D930D29C2200045D7B = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					D85DA6EF30D29C2300045D7B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D85DA6D930D29C2200045D7B;
+					};
+					D85DA6F930D29C2300045D7B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D85DA6D930D29C2200045D7B;
+					};
+				};
+			};
+			buildConfigurationList = D85DA6D530D29C2200045D7B /* Build configuration list for PBXProject "Football_team" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D85DA6D130D29C2200045D7B;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				F0A1B2C3D4E5F60718293A03 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D85DA6DB30D29C2200045D7B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D85DA6D930D29C2200045D7B /* Football_team */,
+				D85DA6EF30D29C2300045D7B /* Football_teamTests */,
+				D85DA6F930D29C2300045D7B /* Football_teamUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D85DA6D830D29C2200045D7B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D85DA6EE30D29C2300045D7B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D85DA6F830D29C2300045D7B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D85DA6D630D29C2200045D7B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D85DA6EC30D29C2300045D7B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D85DA6F630D29C2300045D7B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D85DA6F230D29C2300045D7B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D85DA6D930D29C2200045D7B /* Football_team */;
+			targetProxy = D85DA6F130D29C2300045D7B /* PBXContainerItemProxy */;
+		};
+		D85DA6FC30D29C2300045D7B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D85DA6D930D29C2200045D7B /* Football_team */;
+			targetProxy = D85DA6FB30D29C2300045D7B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D85DA70430D29C2300045D7B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F0A1B2C3D4E5F60718293A04 /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Football_team/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "pp.cpp.Football-team";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D85DA70530D29C2300045D7B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F0A1B2C3D4E5F60718293A04 /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Football_team/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "pp.cpp.Football-team";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D85DA70630D29C2300045D7B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D85DA70730D29C2300045D7B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D85DA70930D29C2300045D7B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "pp.cpp.Football-teamTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Football_team.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Football_team";
+			};
+			name = Debug;
+		};
+		D85DA70A30D29C2300045D7B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "pp.cpp.Football-teamTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Football_team.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Football_team";
+			};
+			name = Release;
+		};
+		D85DA70C30D29C2300045D7B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "pp.cpp.Football-teamUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Football_team;
+			};
+			name = Debug;
+		};
+		D85DA70D30D29C2300045D7B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "pp.cpp.Football-teamUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Football_team;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D85DA6D530D29C2200045D7B /* Build configuration list for PBXProject "Football_team" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D85DA70630D29C2300045D7B /* Debug */,
+				D85DA70730D29C2300045D7B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D85DA70330D29C2300045D7B /* Build configuration list for PBXNativeTarget "Football_team" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D85DA70430D29C2300045D7B /* Debug */,
+				D85DA70530D29C2300045D7B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D85DA70830D29C2300045D7B /* Build configuration list for PBXNativeTarget "Football_teamTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D85DA70930D29C2300045D7B /* Debug */,
+				D85DA70A30D29C2300045D7B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D85DA70B30D29C2300045D7B /* Build configuration list for PBXNativeTarget "Football_teamUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D85DA70C30D29C2300045D7B /* Debug */,
+				D85DA70D30D29C2300045D7B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F0A1B2C3D4E5F60718293A03 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F0A1B2C3D4E5F60718293A02 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F0A1B2C3D4E5F60718293A03 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D85DA6D230D29C2200045D7B /* Project object */;
+}

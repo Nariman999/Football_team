@@ -1,0 +1,9 @@
+// Config.xcconfig
+// Build settings shared by every build of the app.
+// The real API keys are in Secrets.xcconfig, which is listed in .gitignore.
+// To build the app: copy Secrets.example.xcconfig to Secrets.xcconfig and fill in the keys.
+
+FOOTBALL_DATA_API_KEY =
+SPORTSDB_API_KEY =
+
+#include? "Secrets.xcconfig"
